@@ -1,0 +1,40 @@
+{
+  "scientists": [
+    {
+      "name": "Marie Curie",
+      "field": "Physics",
+      "country": "Poland",
+      "born": 1867
+    },
+    {
+      "name": "Rosalind Franklin",
+      "field": "Chemistry",
+      "country": "United Kingdom",
+      "born": 1920
+    },
+    {
+      "name": "Katherine Johnson",
+      "field": "Mathematics",
+      "country": "United States",
+      "born": 1918
+    },
+    {
+      "name": "Tu Youyou",
+      "field": "Medicine",
+      "country": "China",
+      "born": 1930
+    },
+    {
+      "name": "Chien-Shiung Wu",
+      "field": "Physics",
+      "country": "China",
+      "born": 1912
+    },
+    {
+      "name": "Maryam Mirzakhani",
+      "field": "Mathematics",
+      "country": "Iran",
+      "born": 1977
+    }
+  ]
+}
